@@ -1,7 +1,7 @@
 ![Logo Javascript](https://cdn.sanity.io/images/9uwkxuld/production/255cfec31bbbe3b01f9dfffe7a02299fab7cef8f-800x300.png?h=250&auto=format&fit=crop)
 
 # 📖 INDICE 
-###### *(CheckPoint 8)*
+
 
 Bienvenido al mundo del desarrollo web con JavaScript. Este manual ha sido diseñado específicamente para personas que están comenzando su viaje en programación. Cada concepto incluye explicaciones detalladas, ejemplos prácticos, tablas comparativas y consejos útiles para facilitar tu aprendizaje.
 
