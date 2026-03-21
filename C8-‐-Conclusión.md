@@ -1,5 +1,3 @@
-![Conclusion](https://www.cursosgis.com/wp-content/uploads/1-52-700x332.jpg)
-
 # 📚 Conclusión
 Este manual ha cubierto los conceptos fundamentales de JavaScript necesarios para comenzar el desarrollo web moderno. Cada tema ha sido explicado con detalle, ejemplos prácticos y mejores prácticas.
 
