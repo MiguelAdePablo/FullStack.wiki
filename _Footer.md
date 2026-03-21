@@ -1,0 +1,2 @@
+![Avatar](https://raw.githubusercontent.com/MiguelAdePablo/Webserver/refs/heads/main/Images/Github.png) &nbsp;&nbsp;   # Ejercicio Checkpoint 8 
+[Licencia](https://github.com/MiguelAdePablo/FullStack/blob/main/LICENSE)
